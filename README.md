@@ -69,7 +69,7 @@ Caregivers and clinicians can download a comprehensive PDF report.
 ## Evaluation
 
 The real-time risk alert (feature 4) was evaluated against 40 questionnaire items labelled from the hospital's own criteria.
-The current prompt caught 93.3% of flagged answers with 6.7% false alarms, and two items were judged in the reverse direction.
+On the 30 clinical items (scored), the current prompt caught 93.3% of flagged answers with 6.7% false alarms, and two items were judged in the reverse direction. On the 10 lifestyle items (reported, not scored), it caught 50.0% with 10.0% false alarms.
 Prompt changes traded misses for false alarms, so for choice items the alert should follow the hospital criteria directly, with the LLM kept for free-text answers and wording.
 Details, results and how to re-run: [eval/README.md](eval/README.md)
 
